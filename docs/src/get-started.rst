@@ -7,21 +7,11 @@ solvated system in a few lines of Python.
 Installation
 ------------
 
-Install the latest release from PyPI:
+.. include:: ../../README.rst
+   :start-after: inclusion-readme-installation-start
+   :end-before: inclusion-readme-installation-end
 
-.. code-block:: bash
-
-    pip install solvate
-
-Or install the development version directly from GitHub:
-
-.. code-block:: bash
-
-    git clone https://github.com/atomistic-lab/solvate.git
-    cd solvate
-    pip install -e .
-
-solvate requires Python ≥ 3.10 and pulls in :mod:`MDAnalysis` automatically.
+solvate requires Python ≥ 3.8 and pulls in :mod:`MDAnalysis` automatically.
 
 Core concepts
 -------------
