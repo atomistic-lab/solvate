@@ -17,7 +17,7 @@ Henrik Stooß, Philip Loche
 
 - Convert the README to reStructuredText and include its intro, highlights,
   installation and citation sections in the documentation instead of copies;
-  add a ``CITATION.cff``
+  add a ``CITATION.cff`` (#26)
 - Add Zenodo DOI badge and citation info to README and documentation (#22)
 
 - Update repository URLs after the GitHub organization rename to
