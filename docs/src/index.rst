@@ -1,34 +1,16 @@
 solvate
 =======
 
-.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.20395882.svg
-   :target: https://doi.org/10.5281/zenodo.20395882
-   :alt: DOI
-
-**solvate** is a lightweight Python package for quickly building initial
-structures for molecular dynamics simulations. It is built on top of
-:class:`MDAnalysis <MDAnalysis.core.universe.Universe>`, so it interoperates
-cleanly with the rest of the MDAnalysis ecosystem and supports every file
-format MDAnalysis can read or write.
-
-It is inspired by tools such as GROMACS ``solvate``, but exposes a small,
-scriptable Python API that is easy to compose with your own pre-processing
-pipeline.
+.. include:: ../../README.rst
+   :start-after: inclusion-readme-intro-start
+   :end-before: inclusion-readme-intro-end
 
 Highlights
 ----------
 
-- **Geometric insertion** — fill rectangular, cylindrical, or spherical
-  regions with arbitrary molecules.
-- **Fast solvation** — the ``Solvate*`` variants use spatial tiling to
-  populate large boxes orders of magnitude faster than naive insertion.
-- **Specify** ``n`` **or density** — ask for an exact number of molecules or
-  a target number density; solvate figures out the rest.
-- **Built-in water models** — SPC/E, TIP3P, and TIP4P/ε are included; custom
-  3- and 4-site models are one function call away.
-- **MDAnalysis-native** — inputs and outputs are
-  :class:`~MDAnalysis.core.universe.Universe` objects, so writing to any
-  supported format is a one-liner.
+.. include:: ../../README.rst
+   :start-after: inclusion-readme-highlights-start
+   :end-before: inclusion-readme-highlights-end
 
 A 30-second example
 -------------------
@@ -48,8 +30,9 @@ A 30-second example
 Citing solvate
 --------------
 
-If you use solvate in your research, please cite it via its Zenodo record:
-`10.5281/zenodo.20395882 <https://doi.org/10.5281/zenodo.20395882>`_.
+.. include:: ../../README.rst
+   :start-after: inclusion-readme-cite-start
+   :end-before: inclusion-readme-cite-end
 
 .. toctree::
    :maxdepth: 2

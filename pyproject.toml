@@ -14,7 +14,7 @@ authors = [{name = "MAICoS Developer Team"}]
 maintainers = [
     {name = "Henrik Stooß"},
 ]
-readme = "README.md"
+readme = "README.rst"
 requires-python = ">=3.8"
 keywords = ["Science", "Molecular Dynamics", "Confined Systems", "MDAnalysis"]
 license = "GPL-3.0-or-later"

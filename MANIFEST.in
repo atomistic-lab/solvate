@@ -7,7 +7,8 @@ include docs/requirements.txt
 
 include AUTHORS.rst
 include CHANGELOG.rst
-include README.md
+include README.rst
+include CITATION.cff
 include MANIFEST.in
 
 exclude example.ipynb
